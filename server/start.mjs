@@ -1,0 +1,3 @@
+import {fileURLToPath} from 'node:url';import {createApp} from './app.mjs';import {config} from './security.mjs';
+const c=config(),server=createApp(c,{publicDir:fileURLToPath(new URL('../public/',import.meta.url))});server.listen(c.port,c.host,()=>console.log('MedAxis : '+c.origin+' — comptes '+(c.enabled?'ouverts':'fermés')));
+server.on('error',error=>{console.error('Démarrage impossible : '+error.code);process.exit(1)});let stopping=false;function stop(){if(stopping)return;stopping=true;server.close(()=>process.exit(0));setTimeout(()=>process.exit(1),10000).unref()}process.on('SIGTERM',stop);process.on('SIGINT',stop);

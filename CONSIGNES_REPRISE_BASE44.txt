@@ -1,0 +1,21 @@
+Reprends MedAxis depuis ce dépôt complet. Commence par lire README.md, ETAT_REEL_ET_RESTANT.md, INSTALLATION.md, server/permissions.mjs et database/004_roles_and_teams.sql. Ce projet existe déjà ; conserve ses contenus et ses ressources.
+
+Objectif : préparer une mise en ligne fonctionnelle sur la solution de destination retenue, sans prétendre qu’un ZIP de sources équivaut à un déploiement Base44 natif. Analyse la prise en charge du serveur Node et de Supabase dans cet environnement. Présente la configuration concrète d’hébergement ou réalise l’adaptation nécessaire avant de déclarer l’application publiée.
+
+Fonctions à préserver : mathématiques, physique-chimie et sciences ; cours animés et audio ; schémas et images ; compétences et prérequis ; QCM dynamiques avec choix Je ne sais pas ; difficulté réellement variable ; concours réels par année, concours blancs, chronomètre, corrigés, bilan et compétences à retravailler ; laboratoires ; planning et progression ; export Excel.
+
+Quatre types de compte :
+- Propriétaire : gestion des comptes, création, modification, types, affectations, suspension, suppression réversible et restauration ; journal des comptes. Aucun tableau financier global ni préparation élève.
+- Administrateur : commerciaux affectés, leurs résultats et finances de son équipe ; fonctions éditoriales et campagnes existantes. La finance est comprise dans ce rôle, pas un cinquième rôle.
+- Commercial : prénom, nom, email et téléphone de ses élèves affectés ; ses campagnes, ses résultats et ses commissions. Pas de résultats scolaires individuels ni données d’autres équipes.
+- Élève : préparation, cours, concours, planning et progression personnels.
+
+Terminer réellement le parcours propriétaire -> création administrateur -> enregistrement visible -> invitation reçue -> confirmation -> choix du mot de passe -> connexion au bon espace. Les emails et la sécurité initiale ne sont pas encore validés en conditions réelles. Un enregistrement en attente d’activation ne doit jamais être annoncé comme une invitation reçue.
+
+Aucun compte de démonstration ni bascule artificielle de rôle. Pas d’attribution de privilèges depuis des données contrôlées par l’utilisateur. Conserver confirmation email, protection de session et double authentification des gestionnaires. Vérifier les autorisations dans le serveur et la base, pas uniquement dans les menus.
+
+Ne jamais importer ou demander des mots de passe dans le chat. Les secrets ne sont pas fournis dans le dépôt. Réutiliser la base Supabase existante sans la réinitialiser ; si un changement de base est nécessaire, préparer une migration contrôlée et une sauvegarde séparée. Ne pas transférer des comptes ou progressions réels dans des données de démonstration.
+
+Respecter le droit d’auteur. Ne pas reproduire le livre scanné de préparation. Préserver les noms pédagogiques de référence et utiliser des cours et illustrations originaux.
+
+La commercialisation, les paiements, la conformité des traitements de données et la capacité de charge restent à finaliser et à vérifier. Ne pas annoncer une capacité de 500 connexions sans mesure. Conserver une interface française professionnelle, bleue, lisible, avec navigation supérieure.
